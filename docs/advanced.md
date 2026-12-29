@@ -16,7 +16,7 @@
 
 ## 方向一 · 安全运营与事件响应
 
-先修第 10、11、16–20 周。岗位工作包括核实告警、还原时间线、判断影响和交接。先用 [KC7 · 日志调查游戏](https://kc7cyber.com/)，进阶再读 [SigmaHQ / sigma](https://github.com/SigmaHQ/sigma)、[ocsf / ocsf-schema](https://github.com/ocsf/ocsf-schema) 和 [NIST SP 800-61 Rev. 3 · 事件响应](https://csrc.nist.gov/pubs/sp/800/61/r3/final)。
+先修第 10、11、16–20 周。岗位工作包括核实告警、还原时间线、判断影响和交接。先用 [KC7 · 日志调查游戏](https://kc7cyber.com/)，进阶再读 [SigmaHQ / sigma（Sigma 通用日志检测规则库）](https://github.com/SigmaHQ/sigma)、[ocsf / ocsf-schema（开放网络安全模式框架）](https://github.com/ocsf/ocsf-schema) 和 [NIST SP 800-61 Rev. 3 · 事件响应](https://csrc.nist.gov/pubs/sp/800/61/r3/final)。
 
 - **前 30 天**。每周做一个纯文本案例。先写调查问题再查数据。每个结论都附时间、时区、来源及记录编号。
 - **第 31–60 天**。把实验五扩充为两种来源，补设备类型与时区。在副本里加入重复事件、延迟到达和空字段。说明哪些数据能直接合并，哪些需要人工确认。
@@ -25,7 +25,7 @@
 
 ## 方向二 · 应用安全与安全开发
 
-先修基础编程、HTTP 和第 13–15 周。学习顺序为 [OWASP Top 10 · 2025 版](https://owasp.org/Top10/2025/)、[OWASP · Threat Modeling](https://owasp.org/www-community/Threat_Modeling)、[OWASP · Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[OWASP / ASVS](https://github.com/OWASP/ASVS)。Top 10 适合认识风险类别，ASVS 可用于列出能核验的控制要求。
+先修基础编程、HTTP 和第 13–15 周。学习顺序为 [OWASP Top 10 · 2025 版](https://owasp.org/Top10/2025/)、[OWASP · Threat Modeling](https://owasp.org/www-community/Threat_Modeling)、[OWASP · Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)、[OWASP / ASVS（OWASP 应用安全验证标准）](https://github.com/OWASP/ASVS)。Top 10 适合认识风险类别，ASVS 可用于列出能核验的控制要求。
 
 - **前 30 天**。给自己编写的本地笔记程序画数据流图。写纯函数判断一个角色能否对一篇笔记执行某动作。使用虚构用户，覆盖实验四全部六格。
 - **第 31–60 天**。新增一种“协作者只读”角色。先更新需求表，再改实现和测试。随后加入授权到期、账号停用、归属信息缺失三个边界条件。

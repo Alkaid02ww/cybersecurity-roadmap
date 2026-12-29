@@ -186,7 +186,7 @@
 - [ ] **动手**　画浏览器、应用服务、文件存储、备份四个节点，标出信任边界。在三条数据流旁各写一个担忧和控制措施。
 - [ ] **验收**　交一页图。每个担忧都能对应到保护对象、可能后果和能被检查的证据。
 
-[实验4](../labs/README.md#lab4)　·　[OWASP · Threat Modeling](https://owasp.org/www-community/Threat_Modeling) · [OWASP Top 10 · 2025 版](https://owasp.org/Top10/2025/) · [OWASP / threat-dragon](https://github.com/OWASP/threat-dragon)
+[实验4](../labs/README.md#lab4)　·　[OWASP · Threat Modeling](https://owasp.org/www-community/Threat_Modeling) · [OWASP Top 10 · 2025 版](https://owasp.org/Top10/2025/) · [OWASP / threat-dragon（OWASP 威胁建模工具）](https://github.com/OWASP/threat-dragon)
 
 <a id="w15"></a>
 
@@ -198,7 +198,7 @@
 - [ ] **动手**　给实验四的拒绝事件设计一条虚构日志。删去内容正文、原始会话标识和多余联系方式。再写一次依赖更新的回退条件。
 - [ ] **验收**　交出保留字段、删除字段各自的理由。能按事件号查找同一条记录，又无法从日志直接登录或读到笔记正文。
 
-[实验4](../labs/README.md#lab4)　·　[OWASP · Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) · [GitHub · 关于 Dependabot 警报](https://docs.github.com/zh/code-security/dependabot/dependabot-alerts/about-dependabot-alerts) · [OWASP / CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)
+[实验4](../labs/README.md#lab4)　·　[OWASP · Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) · [GitHub · 关于 Dependabot 警报](https://docs.github.com/zh/code-security/dependabot/dependabot-alerts/about-dependabot-alerts) · [OWASP / CheatSheetSeries（OWASP 安全速查表系列）](https://github.com/OWASP/CheatSheetSeries)
 
 <a id="w16"></a>
 
@@ -210,7 +210,7 @@
 - [ ] **动手**　把系统登录、应用打开文件、服务返回拒绝分成三类。用本地样例做字段映射，添加来源、时区、缺失值说明。
 - [ ] **验收**　写一份字段字典。指出两项当前记录无法回答的问题，例如某次登录是否由账号本人操作。
 
-[实验4](../labs/README.md#lab4)　·　[微软 · 高级审核策略配置设置](https://learn.microsoft.com/zh-cn/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration) · [微软 Sysinternals · 进程浏览器](https://learn.microsoft.com/zh-cn/sysinternals/downloads/process-explorer) · [ocsf / ocsf-schema](https://github.com/ocsf/ocsf-schema)
+[实验4](../labs/README.md#lab4)　·　[微软 · 高级审核策略配置设置](https://learn.microsoft.com/zh-cn/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration) · [微软 Sysinternals · 进程浏览器](https://learn.microsoft.com/zh-cn/sysinternals/downloads/process-explorer) · [ocsf / ocsf-schema（开放网络安全模式框架）](https://github.com/ocsf/ocsf-schema)
 
 ## 安全运营与响应 · 第 17–20 周
 
@@ -250,7 +250,7 @@
 - [ ] **动手**　按实验五给的额外标签，比较两个阈值的结果。保留未知标签，写出向谁索取什么证据。
 - [ ] **验收**　交一张对比表，标明样本量、分母和未判定项，能说清为什么这份小样本不足以确定生产阈值。
 
-[实验5](../labs/README.md#lab5)　·　[Blue Team Labs Online · 防守挑战](https://blueteamlabs.online/) · [CyberDefenders · 蓝队案例库](https://cyberdefenders.org/blueteam-ctf-challenges/) · [SigmaHQ / sigma](https://github.com/SigmaHQ/sigma)
+[实验5](../labs/README.md#lab5)　·　[Blue Team Labs Online · 防守挑战](https://blueteamlabs.online/) · [CyberDefenders · 蓝队案例库](https://cyberdefenders.org/blueteam-ctf-challenges/) · [SigmaHQ / sigma（Sigma 通用日志检测规则库）](https://github.com/SigmaHQ/sigma)
 
 <a id="w20"></a>
 
@@ -278,7 +278,7 @@
 - [ ] **动手**　写项目说明，包含服务对象、问题、输入、范围、明确不做的事、三条验收条件。选择一个两周内做得完的最小版本。
 - [ ] **验收**　说明谁会用这份作品作什么决定。无需提供真实数据、云账单或付费订阅就能开始。
 
-[进阶路线](advanced.md)　·　[NIST NICE · 网络安全工作角色](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) · [OWASP / ASVS](https://github.com/OWASP/ASVS) · [TryHackMe · SOC Level 1](https://tryhackme.com/path/outline/soclevel1)
+[进阶路线](advanced.md)　·　[NIST NICE · 网络安全工作角色](https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center) · [OWASP / ASVS（OWASP 应用安全验证标准）](https://github.com/OWASP/ASVS) · [TryHackMe · SOC Level 1](https://tryhackme.com/path/outline/soclevel1)
 
 <a id="w22"></a>
 
@@ -290,7 +290,7 @@
 - [ ] **动手**　做出一份能独立打开的报告、矩阵或脚本。给每个结论附一条样例记录，至少包含一个正常和一个异常情形。
 - [ ] **验收**　交第一版作品。能把“应该更安全”改成“给定什么输入，预期是什么，实际结果是什么”。
 
-[进阶路线](advanced.md)　·　[OWASP / CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) · [Kubernetes · 安全检查清单](https://kubernetes.io/zh-cn/docs/concepts/security/security-checklist/) · [OWASP · 大语言模型应用风险](https://genai.owasp.org/llm-top-10/)
+[进阶路线](advanced.md)　·　[OWASP / CheatSheetSeries（OWASP 安全速查表系列）](https://github.com/OWASP/CheatSheetSeries) · [Kubernetes · 安全检查清单](https://kubernetes.io/zh-cn/docs/concepts/security/security-checklist/) · [OWASP · 大语言模型应用风险](https://genai.owasp.org/llm-top-10/)
 
 <a id="w23"></a>
 
@@ -302,7 +302,7 @@
 - [ ] **动手**　给作品加三个对照样例，覆盖数据缺失、正常例外和边界条件。用一张表对比预期与实际，修正发现的问题。
 - [ ] **验收**　三项结果都能重复。写出至少一处修订，或写明在什么条件下当前结论必须重做。
 
-[进阶路线](advanced.md)　·　[GitHub · Hello World 中文教程](https://docs.github.com/zh/get-started/using-github/hello-world) · [skills / introduction-to-github](https://github.com/skills/introduction-to-github)
+[进阶路线](advanced.md)　·　[GitHub · Hello World 中文教程](https://docs.github.com/zh/get-started/using-github/hello-world) · [skills / introduction-to-github（GitHub 入门）](https://github.com/skills/introduction-to-github)
 
 <a id="w24"></a>
 

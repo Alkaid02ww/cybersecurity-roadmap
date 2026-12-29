@@ -146,17 +146,17 @@
 
 | 首学周 | 直达入口 | 语言与门槛 | 推荐看什么、练什么 |
 |---|---|---|---|
-| 1 | [1c7 / Crash-Course-Computer-Science-Chinese](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | 中文 · 公开 | 跟第 18、28–31 集查术语与笔记。合上字幕后复述一个概念。 |
-| 4 | [missing-semester-cn / missing-semester-cn.github.io](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | 中文 · 公开 | 找 Shell 与版本控制的中文材料，建立自己的命令对照表。 |
-| 5 | [PKUFlyingPig / cs-self-learning](https://github.com/PKUFlyingPig/cs-self-learning) | 中文 · 公开 | 计算机自学指南。只选当前缺的网络、操作系统章节，不要同时开多门课。 |
-| 12 | [skills / introduction-to-github](https://github.com/skills/introduction-to-github) | 英文 · 公开 | 先读 README 的练习步骤。用单独的练习副本熟悉分支和评审，避免向上游提交练习。 |
-| 14 | [OWASP / threat-dragon](https://github.com/OWASP/threat-dragon) | 英文 · 公开 | 先读威胁建模工具的介绍，在纸上画客户端、服务端、文件存储和数据流即可。 |
-| 15 | [OWASP / CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) | 英文 · 公开 | 打开 cheatsheets 下的日志或授权速查表，把一条建议改写成验收条件。 |
-| 16 | [ocsf / ocsf-schema](https://github.com/ocsf/ocsf-schema) | 英文 · 公开 | 观察事件字段与分类。给实验日志写一个转换表，区分事件和结果。 |
-| 21 | [OWASP / ASVS](https://github.com/OWASP/ASVS) | 英文 · 公开 | 从发布版挑选访问控制与日志要求，固定版本并保留条目编号。做三条证据映射。 |
-| 21 | [SigmaHQ / sigma](https://github.com/SigmaHQ/sigma) | 英文 · 公开 | 只选一条登录相关检测规则读标题、日志来源、条件和误报说明。对照本地数据列出缺少的字段。 |
-| 21 | [wazuh / wazuh](https://github.com/wazuh/wazuh) | 英文 · 公开 | 阅读平台架构与说明，画出采集、分析和展示的分工。第一轮无须部署集群。 |
-| 22 | [kubernetes / website](https://github.com/kubernetes/website) | 中英 · 公开 | 从中文安全清单回看文档源文件，比较同一项建议的中英文表述，练习追溯版本。 |
+| 1 | [1c7 / Crash-Course-Computer-Science-Chinese（计算机科学速成课中文版）](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | 中文 · 公开 | 跟第 18、28–31 集查术语与笔记。合上字幕后复述一个概念。 |
+| 4 | [missing-semester-cn / missing-semester-cn.github.io（计算机教育中缺失的一课中文版）](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | 中文 · 公开 | 找 Shell 与版本控制的中文材料，建立自己的命令对照表。 |
+| 5 | [PKUFlyingPig / cs-self-learning（计算机自学指南）](https://github.com/PKUFlyingPig/cs-self-learning) | 中文 · 公开 | 计算机自学指南。只选当前缺的网络、操作系统章节，不要同时开多门课。 |
+| 12 | [skills / introduction-to-github（GitHub 入门）](https://github.com/skills/introduction-to-github) | 英文 · 公开 | 先读 README 的练习步骤。用单独的练习副本熟悉分支和评审，避免向上游提交练习。 |
+| 14 | [OWASP / threat-dragon（OWASP 威胁建模工具）](https://github.com/OWASP/threat-dragon) | 英文 · 公开 | 先读威胁建模工具的介绍，在纸上画客户端、服务端、文件存储和数据流即可。 |
+| 15 | [OWASP / CheatSheetSeries（OWASP 安全速查表系列）](https://github.com/OWASP/CheatSheetSeries) | 英文 · 公开 | 打开 cheatsheets 下的日志或授权速查表，把一条建议改写成验收条件。 |
+| 16 | [ocsf / ocsf-schema（开放网络安全模式框架）](https://github.com/ocsf/ocsf-schema) | 英文 · 公开 | 观察事件字段与分类。给实验日志写一个转换表，区分事件和结果。 |
+| 21 | [OWASP / ASVS（OWASP 应用安全验证标准）](https://github.com/OWASP/ASVS) | 英文 · 公开 | 从发布版挑选访问控制与日志要求，固定版本并保留条目编号。做三条证据映射。 |
+| 21 | [SigmaHQ / sigma（Sigma 通用日志检测规则库）](https://github.com/SigmaHQ/sigma) | 英文 · 公开 | 只选一条登录相关检测规则读标题、日志来源、条件和误报说明。对照本地数据列出缺少的字段。 |
+| 21 | [wazuh / wazuh（Wazuh 开源安全监测平台）](https://github.com/wazuh/wazuh) | 英文 · 公开 | 阅读平台架构与说明，画出采集、分析和展示的分工。第一轮无须部署集群。 |
+| 22 | [kubernetes / website（Kubernetes 官方文档网站）](https://github.com/kubernetes/website) | 中英 · 公开 | 从中文安全清单回看文档源文件，比较同一项建议的中英文表述，练习追溯版本。 |
 
 ## 平台进不去时
 

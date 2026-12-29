@@ -146,8 +146,8 @@
 
 | 首学周 | 直达入口 | 语言与门槛 | 推荐看什么、练什么 |
 |---|---|---|---|
-| 1 | [1c7 / Crash-Course-Computer-Science-Chinese（计算机科学速成课中文版）](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | 中文 · 公开 | 跟第 18、28–31 集查术语与笔记。合上字幕后复述一个概念。 |
-| 4 | [missing-semester-cn / missing-semester-cn.github.io（计算机教育中缺失的一课中文版）](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | 中文 · 公开 | 找 Shell 与版本控制的中文材料，建立自己的命令对照表。 |
+| 1 | [1c7 / Crash-Course-Computer-Science-Chinese（计算机科学速成课）](https://github.com/1c7/Crash-Course-Computer-Science-Chinese) | 中文 · 公开 | 跟第 18、28–31 集查术语与笔记。合上字幕后复述一个概念。 |
+| 4 | [missing-semester-cn / missing-semester-cn.github.io（计算机教育中缺失的一课）](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | 中文 · 公开 | 找 Shell 与版本控制的中文材料，建立自己的命令对照表。 |
 | 5 | [PKUFlyingPig / cs-self-learning（计算机自学指南）](https://github.com/PKUFlyingPig/cs-self-learning) | 中文 · 公开 | 计算机自学指南。只选当前缺的网络、操作系统章节，不要同时开多门课。 |
 | 12 | [skills / introduction-to-github（GitHub 入门）](https://github.com/skills/introduction-to-github) | 英文 · 公开 | 先读 README 的练习步骤。用单独的练习副本熟悉分支和评审，避免向上游提交练习。 |
 | 14 | [OWASP / threat-dragon（OWASP 威胁建模工具）](https://github.com/OWASP/threat-dragon) | 英文 · 公开 | 先读威胁建模工具的介绍，在纸上画客户端、服务端、文件存储和数据流即可。 |

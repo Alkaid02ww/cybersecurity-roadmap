@@ -1,8 +1,8 @@
-# cybersecurity-roadmap-zh · 网络安全学习路线图（中文版）
+# cybersecurity-roadmap · 网络安全学习路线图
 
 第一次打开终端也能跟着做。用 24 周学会读懂一次网页请求、判断一条告警、设计一组权限，再完成一份能让别人复核的安全作品。后续沿五个方向继续深入。
 
-**[打开交互学习页](https://alkaid02ww.github.io/cybersecurity-roadmap-zh/)**　·　[下载完整学习包](https://github.com/Alkaid02ww/cybersecurity-roadmap-zh/archive/refs/heads/main.zip)　·　[第一周每天做什么](docs/first.md)　·　[精选课程与练习平台](docs/resources.md)
+**[打开交互学习页](https://alkaid02ww.github.io/cybersecurity-roadmap/)**　·　[下载完整学习包](https://github.com/Alkaid02ww/cybersecurity-roadmap/archive/refs/heads/main.zip)　·　[第一周每天做什么](docs/first.md)　·　[精选课程与练习平台](docs/resources.md)
 
 ## 今天只做一件事
 
